@@ -4,8 +4,14 @@
 - Bio: Student
 - Github: [Harsh More](https://github.com/moreharsh)
 
+#### Name: [Anupam Chaudhary](https://github.com/anupam311/)
 
-## Name: Soumya Kushwaha(https://github.com/Soumya-Kushwaha)
+- Place: Haryana, India
+- Bio: Student
+- Github: [Anupam Chaudhary](https://github.com/anupam311)
+
+
+## Name: [Soumya Kushwaha](https://github.com/Soumya-Kushwaha)
 
 - Place: Madhya Pradesh, India
 - Bio: Student
